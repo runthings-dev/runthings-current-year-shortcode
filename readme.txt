@@ -1,7 +1,7 @@
 === Current Year Shortcode ===
 Contributors: runthingsdev
 Tags: shortcode, year, copyright, date, dynamic-content
-Tested up to: 7.1
+Tested up to: 7.2
 Requires at least: 6.0
 Requires PHP: 7.4
 Stable tag: 2.1.2
