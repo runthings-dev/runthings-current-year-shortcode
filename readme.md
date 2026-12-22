@@ -87,6 +87,11 @@ When using a date range with years in the same century (e.g., 2020-2027), the 's
 
 ## Changelog
 
+### 2.1.4 - 22nd December 2026
+
+- Add a WordPress Playground preview with interactive shortcode examples.
+- Update year examples to 2027.
+
 ### 2.1.3 - 30th November 2026
 
 - Update WordPress tested-up-to metadata to 7.2.
