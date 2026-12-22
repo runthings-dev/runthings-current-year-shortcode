@@ -21,18 +21,18 @@ If `[year]` is used by another plugin, then it uses the fallback `[runthings_yea
 = Features =
 * Display current year with `[year]`
 * Create a dynamic year range with `[year from="2020"]`
-* Abbreviated year format with `[year from="2020" mode="short"]`, which shows "2020-26" (if the current year is 2026)
+* Abbreviated year format with `[year from="2020" mode="short"]`, which shows "2020-27" (if the current year is 2027)
 * Automatic fallback shortcode `[runthings_year]` if another plugin already uses the 'year' shortcode
 * Filter (`runthings_current_year_shortcode_tag`) to set your own shortcode
 
 = Usage Examples =
-Assuming the current year is 2026:
+Assuming the current year is 2027:
 
-* `[year]` displays "2026"
-* `[year from="2026"]` displays "2026" (since it's the current year)
-* `[year from="1983"]` displays "1983-2026"
-* `[year from="2020" mode="short"]` displays "2020-26" (shortened current year)
-* `[year from="1995" mode="short"]` displays "1995-2026" (not shortened because centuries differ)
+* `[year]` displays "2027"
+* `[year from="2027"]` displays "2027" (since it's the current year)
+* `[year from="1983"]` displays "1983-2027"
+* `[year from="2020" mode="short"]` displays "2020-27" (shortened current year)
+* `[year from="1995" mode="short"]` displays "1995-2027" (not shortened because centuries differ)
 
 == Installation ==
 
@@ -56,7 +56,7 @@ Yes! This shortcode works perfectly in footer widgets, custom footer code, or an
 
 = What's the 'mode=short' parameter for? =
 
-When using a date range with years in the same century (e.g., 2020-2026), the 'short' mode will abbreviate the end year to just the last digits (2020-26), creating a cleaner look for your copyright statements.
+When using a date range with years in the same century (e.g., 2020-2027), the 'short' mode will abbreviate the end year to just the last digits (2020-27), creating a cleaner look for your copyright statements.
 
 == Screenshots ==
 
@@ -128,7 +128,7 @@ For detailed documentation and examples, see the [full documentation on GitHub](
 
 == Additional Notes ==
 
-Built by Matthew Harris of runthings.dev, copyright 2021-2026.
+Built by Matthew Harris of runthings.dev, copyright 2021.
 
 Visit [runthings.dev](https://runthings.dev/) for more WordPress plugins and resources.
 
